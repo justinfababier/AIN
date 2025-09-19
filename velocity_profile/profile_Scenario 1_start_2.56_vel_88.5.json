@@ -1,0 +1,180 @@
+{
+    "parameters": [
+        {
+            "Current green window end": 19.4,
+            "Next green window start": 119.4,
+            "Next green window end": 169,
+            "Current Velocity:": "88.5 km/h"
+        }
+    ],
+    "profile": [
+        {
+            "time": 2.56,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 2.66,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 2.76,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 2.86,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 2.96,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.06,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.16,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.26,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.36,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.46,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.56,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.66,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.76,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.86,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 3.96,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.06,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.16,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.26,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.36,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.46,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.56,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.66,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.76,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.86,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 4.96,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.06,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.16,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.26,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.36,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.46,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.56,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.66,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.76,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.86,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 5.96,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 6.06,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 6.16,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 6.26,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 6.36,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 6.46,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 6.56,
+            "velocity_kmh": 88.5
+        },
+        {
+            "time": 6.66,
+            "velocity_kmh": 88.5
+        }
+    ]
+}
