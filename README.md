@@ -86,7 +86,7 @@ Refer to the `test_data_captures/` directory for sample PCAP files.
 ## Documentation
 
 Full technical details, system requirements, state machines, flowcharts, and handoff instructions are available in the primary project document:
-**`AIN_Handoff_Guide_v2.0.1.pdf`**
+**`AIN_Handoff_Guide_v2.0.2.pdf`**
 
 ---
 
