@@ -31,8 +31,6 @@ The system is modular, consisting of three main Python subsystems integrated via
 
 ## Quick Start
 
-The code in this repository is onl
-
 ### Prerequisites
 
 * **OS:** Ubuntu 22.04 LTS or Windows 11
